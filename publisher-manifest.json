@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "c9088707d962fd498544eb08",
+  "owner": "jyqtvbjrr",
+  "repo": "page-169564f23bb4a00d439708d4",
+  "title": "Stashbox",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "169564f23bb4a00d439708d4",
+      "a": "Stashbox",
+      "b": "机场官网线路发布页",
+      "entity": "Stashbox",
+      "brand": "Stashbox",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "a7285a4742e423b76c5028522361aadec258511e0ad89e6d5bcda3081f583cbf",
+      "content": {
+        "primary_entity": "Stashbox",
+        "keyword1": "Stashbox",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_DESCRIPTION": "，Stashbox 面向需要稳定海外网络加速的用户，提供基础版、旗舰版、团队版三档订阅。基础版每月 100GB 流量，支持 3 台设备同时在线；旗舰版每月 300GB 流量，支持 5 台设备在线，并配备 IPLC 专线游戏加速优化；团队版每月 1000GB 流量，支持 20 台设备同时在线，可定制企业路由。按年付更划算，旗舰版按年付仅需 ¥350/年。",
+          "AI_HERO_SUBTITLE": "多设备海外加速订阅",
+          "AI_HERO_INTRO": "Stashbox 提供多条海外加速线路与订阅套餐，覆盖日常浏览、流媒体播放与游戏加速等场景。用户可根据设备数量和流量需求，在基础版、旗舰版和团队版之间选择，并按自己的客户端配置订阅。",
+          "AI_VISUAL_TITLE": "Stashbox 加速订阅",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人到团队",
+          "AI_HIGHLIGHT_2": "旗舰版支持 5 台设备在线",
+          "AI_HIGHLIGHT_3": "团队版可定制企业路由",
+          "AI_FEATURES_TITLE": "套餐与设备选择",
+          "AI_FEATURES_INTRO": "根据设备数量、月流量与线路需求挑选合适套餐。",
+          "AI_FEATURE_TITLE_1": "按设备数选套餐",
+          "AI_FEATURE_TEXT_1": "基础版适合 3 台以内设备，旗舰版支持 5 台，团队版可达 20 台同时在线。",
+          "AI_FEATURE_TITLE_2": "流量与线路差异",
+          "AI_FEATURE_TEXT_2": "基础版 100GB、旗舰版 300GB、团队版 1000GB，旗舰与团队版含更高带宽节点。",
+          "AI_FEATURE_TITLE_3": "订阅周期灵活",
+          "AI_FEATURE_TEXT_3": "支持按月或按年付费，三档套餐均有年付价格，长期使用更节省。",
+          "AI_CLIENTS_TITLE": "选择客户端",
+          "AI_CLIENTS_INTRO": "不同设备可选择常见客户端导入订阅，使用前请确认系统版本与客户端说明。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版 ¥15/月，旗舰版 ¥35/月，团队版 ¥85/月。按年付分别仅需 ¥150/年、¥350/年、¥850/年。",
+          "AI_GUIDE_TITLE": "配置步骤",
+          "AI_GUIDE_INTRO": "确认套餐后，按三步完成客户端订阅配置。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TEXT_1": "根据设备数量和月流量需求，从基础版、旗舰版或团队版中选定套餐。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认设备系统版本、客户端类型与同时在线设备数是否符合所选套餐限制。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "参照所选客户端的使用文档，导入订阅信息并连接节点。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "Stashbox 支持多少台设备同时在线？",
+          "AI_FAQ_ANSWER_1": "基础版支持 3 台设备同时在线，旗舰版支持 5 台，团队版支持 20 台。超出数量可能导致连接受限，可根据实际设备数选择套餐。",
+          "AI_FAQ_QUESTION_2": "月流量用完了会怎样？",
+          "AI_FAQ_ANSWER_2": "各套餐设有月流量额度，基础版 100GB、旗舰版 300GB、团队版 1000GB。当月流量用尽后，可等待下月重置或升级更高档套餐。",
+          "AI_FAQ_QUESTION_3": "按年付和按月付有什么区别？",
+          "AI_FAQ_ANSWER_3": "按年付价格更低，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年。按月付则每月 ¥15 起，适合短期使用。",
+          "AI_FAQ_QUESTION_4": "旗舰版和团队版线路有什么不同？",
+          "AI_FAQ_ANSWER_4": "旗舰版配备 IPLC 专线游戏加速优化与全节点原生流媒体解锁，团队版提供 VIP 专属高带宽节点，并支持企业定制路由。",
+          "AI_FAQ_QUESTION_5": "订阅如何导入客户端？",
+          "AI_FAQ_ANSWER_5": "选择与设备匹配的客户端后，按照该客户端的使用文档导入订阅信息即可。不同系统与客户端的导入方式略有差异。",
+          "AI_CLOSING_TITLE": "选择适合的加速套餐",
+          "AI_CLOSING_TEXT": "根据设备数量与月流量需求选定套餐，按步骤完成订阅配置。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "1b5e.com",
+    "host": "1b5e.com"
+  },
+  "file_hashes": {
+    "index.html": "10cf5c9c00f5a56e7ed83b56ca6a95df0012ade68fbbdcd006ee8986d92d64ba",
+    "sitemap.xml": "dcbfb3825b39a1abce9599a21bb32b3aa55d7be39b20b0dabe1464199f4522f9",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "c9a5991f6ffaa78d4664ee1845252e236a91a8f86d16d0a626ae3039fea2063a",
+    "robots.txt": "268d017624844336571094f1744d7d53820e4a67771d671f9e844e2c7caaad33",
+    "75ff4c1f837ef401849e664cefc77d32.txt": "91d5073f12674968ed5fd543e4d9866eff66b3aa8835f8ecb31c07264a73fc60"
+  },
+  "revision": "d4c887d3c6a6f915d4fcd9c93b65066b017293ae4b7d288c850f921cb2b97299"
+}
